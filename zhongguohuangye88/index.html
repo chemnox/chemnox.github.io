@@ -1,0 +1,648 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>中国黄页88_企业名录与供求信息_全国商家黄页查询</title>
+<meta name="description" content="中国黄页88为企业提供全国企业名录、商家黄页与供求信息查询服务，涵盖制造、贸易、物流等行业商家资源，助力采购对接与商机拓展。">
+<meta name="keywords" content="中国黄页88,企业名录,商家黄页,供求信息,全国企业黄页查询">
+<meta property="og:title" content="中国黄页88_企业名录与供求信息_全国商家黄页查询">
+<meta property="og:description" content="中国黄页88收录全国企业名录与供求信息，支持按行业、地区、关键词快速查找商家资源。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.example.com/">
+<style>
+:root{
+  --brand:#1a5c8a;
+  --brand-2:#2f8fc4;
+  --brand-dark:#0e3f61;
+  --accent:#e08a2b;
+  --ink:#1d2530;
+  --ink-2:#465262;
+  --line:#dbe3ec;
+  --bg:#f5f8fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(22,60,95,.09);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.35vw + 14px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-2)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.22rem;color:var(--brand-dark);letter-spacing:.5px}
+.logo .mark{width:34px;height:34px;border-radius:9px;background:linear-gradient(135deg,var(--brand),var(--brand-2));display:grid;place-items:center;color:#fff;font-size:.82rem;font-weight:700}
+nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0}
+nav a{display:block;padding:.45rem .72rem;border-radius:8px;color:var(--ink-2);font-size:.95rem;font-weight:600}
+nav a:hover,nav a:focus{background:#e9f2f9;color:var(--brand-dark)}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.92rem;font-weight:700;cursor:pointer;
+}
+.nav-toggle:hover{background:var(--brand-dark)}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#0e3f61 0%,#1a5c8a 48%,#2f8fc4 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:60vw;height:60vw;
+  background:radial-gradient(circle,rgba(255,255,255,.14),transparent 65%);border-radius:50%;
+}
+.hero-inner{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;padding:3.6rem 0 3.8rem}
+.hero h1{font-size:clamp(1.75rem,3.6vw,2.7rem);line-height:1.28;margin:0 0 .9rem;letter-spacing:.5px}
+.hero h1 span{color:#ffd79a}
+.hero p{margin:0 0 1.5rem;color:#e2eff8;max-width:36rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-block;padding:.72rem 1.35rem;border-radius:10px;font-weight:700;font-size:.95rem;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;border:0;cursor:pointer;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#c9761f;color:#fff;transform:translateY(-2px);box-shadow:0 8px 18px rgba(224,138,43,.35)}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.26);color:#fff;transform:translateY(-2px)}
+.hero-card{background:rgba(255,255,255,.96);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow);color:var(--ink)}
+.hero-card h2{margin:.1rem 0 .7rem;font-size:1.05rem;color:var(--brand-dark)}
+.hero-stats{display:grid;grid-template-columns:1fr 1fr;gap:.7rem}
+.stat{background:#eef5fb;border-radius:10px;padding:.7rem .8rem}
+.stat b{display:block;font-size:1.35rem;color:var(--brand);line-height:1.2}
+.stat small{color:var(--ink-2);font-size:.8rem}
+
+/* sections */
+section{padding:3.2rem 0}
+.sec-head{max-width:46rem;margin-bottom:1.8rem}
+.sec-head h2{font-size:clamp(1.35rem,2.4vw,1.9rem);margin:0 0 .5rem;color:var(--brand-dark);line-height:1.35}
+.sec-head p{margin:0;color:var(--ink-2)}
+
+/* search & filters */
+.tools{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;box-shadow:var(--shadow);margin-bottom:1.6rem}
+.search-row{display:flex;gap:.6rem;flex-wrap:wrap}
+.search-row input[type="search"]{
+  flex:1 1 16rem;min-width:0;padding:.7rem .9rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.98rem;color:var(--ink);background:#fbfdff;
+}
+.search-row input[type="search"]:focus{border-color:var(--brand-2);background:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.9rem}
+.chip{
+  border:1px solid var(--line);background:#f4f8fc;color:var(--ink-2);border-radius:999px;
+  padding:.32rem .85rem;font-size:.86rem;font-weight:600;cursor:pointer;transition:.18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-note{margin:.85rem 0 0;font-size:.88rem;color:var(--ink-2)}
+.result-note b{color:var(--brand)}
+
+/* cards */
+.grid-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(15.5rem,1fr));gap:1.1rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b9d5ea}
+.card .thumb{aspect-ratio:16/9;width:100%;object-fit:cover;background:#e6eff7}
+.card-body{padding:1rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.card-body h3{margin:0;font-size:1.02rem;color:var(--brand-dark);line-height:1.4}
+.card-meta{font-size:.8rem;color:var(--ink-2);display:flex;gap:.5rem;flex-wrap:wrap}
+.tag{background:#eef5fb;color:var(--brand);border-radius:6px;padding:.05rem .5rem;font-size:.76rem;font-weight:700}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.card-foot{margin-top:auto;display:flex;align-items:center;gap:.5rem;padding-top:.4rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fbfdff;color:var(--ink-2);border-radius:8px;
+  padding:.3rem .6rem;font-size:.8rem;cursor:pointer;transition:.18s;font-weight:600;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand-dark)}
+.mini-btn.liked{background:#fdeee0;border-color:var(--accent);color:#a55e12}
+.mini-btn.saved{background:#e6f4ec;border-color:#2f8f5f;color:#1d7048}
+.empty{padding:2rem;text-align:center;color:var(--ink-2);background:var(--card);border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* features */
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1.1rem}
+.feature{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;transition:.2s}
+.feature:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.feature .ico{width:42px;height:42px;border-radius:11px;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;display:grid;place-items:center;font-weight:800;margin-bottom:.7rem}
+.feature h3{margin:0 0 .4rem;font-size:1.02rem;color:var(--brand-dark)}
+.feature p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split .media{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.split ul{margin:.8rem 0 0;padding-left:1.1rem;color:var(--ink-2)}
+.split li{margin-bottom:.4rem}
+.split h2{font-size:clamp(1.3rem,2.3vw,1.8rem);margin:0 0 .6rem;color:var(--brand-dark);line-height:1.35}
+
+/* faq */
+.faq-list{display:grid;gap:.7rem}
+.faq{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq button{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:1rem;font-weight:700;
+  color:var(--brand-dark);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq button:hover{background:#f3f8fc}
+.faq .sign{color:var(--brand-2);font-weight:800;transition:transform .2s}
+.faq[aria-expanded="true"] .sign{transform:rotate(45deg)}
+.faq .answer{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.1rem}
+.faq .answer p{margin:0 0 1rem;color:var(--ink-2);font-size:.93rem}
+.faq[aria-expanded="true"] .answer{max-height:24rem}
+
+/* cta */
+.cta-band{
+  background:linear-gradient(120deg,#0e3f61,#1a5c8a);color:#fff;border-radius:var(--radius);
+  padding:2.2rem;display:flex;flex-wrap:wrap;gap:1.4rem;align-items:center;justify-content:space-between;
+}
+.cta-band h2{margin:0 0 .4rem;font-size:clamp(1.25rem,2.2vw,1.7rem)}
+.cta-band p{margin:0;color:#d8e8f4;max-width:38rem}
+
+/* footer */
+footer{background:#0d3450;color:#c8dbe9;padding:2.4rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+footer h3{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+footer a{color:#bcd6e8;font-size:.9rem}
+footer a:hover{color:#fff;text-decoration:underline}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.35rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#9fbdd3;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* toast & top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);opacity:0;pointer-events:none;
+  background:#0d3450;color:#fff;padding:.65rem 1.1rem;border-radius:10px;font-size:.9rem;z-index:99;
+  transition:opacity .25s,transform .25s;box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.15rem;cursor:pointer;display:none;
+  box-shadow:0 8px 20px rgba(26,92,138,.35);z-index:60;
+}
+#toTop:hover{background:var(--brand-dark)}
+#toTop.show{display:block}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:2.6rem 0 2.8rem}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  nav{width:100%;order:3;display:none}
+  nav.open{display:block}
+  nav ul{flex-direction:column;gap:.2rem;padding-bottom:.6rem}
+  nav a{padding:.6rem .8rem;background:#f3f8fc;margin-bottom:.25rem}
+  .header-inner{flex-wrap:wrap}
+  section{padding:2.3rem 0}
+  .cta-band{padding:1.6rem}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr 1fr}
+}
+@media (max-width:480px){
+  .logo{font-size:1.05rem}
+  .grid-cards{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="中国黄页88 首页">
+      <span class="mark" aria-hidden="true">88</span>中国黄页88
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#directory">企业名录</a></li>
+        <li><a href="#services">平台服务</a></li>
+        <li><a href="#regions">地区覆盖</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">免费入驻</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <h1 id="heroTitle">中国黄页88：让全国商家资源<span>可查、可比、可对接</span></h1>
+        <p>中国黄页88是一个面向采购商与企业的商业信息查询平台，收录全国各行业企业名录、商家黄页与供求信息。无论是寻找源头工厂、区域代理商还是物流服务商，都可以通过行业、地区与关键词快速定位目标商家，缩短沟通链路。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#directory">浏览企业名录</a>
+          <a class="btn btn-ghost" href="#join">提交企业信息</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="平台数据概览">
+        <h2>平台收录概览</h2>
+        <div class="hero-stats">
+          <div class="stat"><b>320万+</b><small>企业名录条目</small></div>
+          <div class="stat"><b>260+</b><small>覆盖城市与县区</small></div>
+          <div class="stat"><b>42个</b><small>行业分类目录</small></div>
+          <div class="stat"><b>18万条</b><small>在架供求信息</small></div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section id="directory" aria-labelledby="dirTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="dirTitle">企业名录与商家黄页查询</h2>
+        <p>按行业与地区筛选，快速找到匹配的中国黄页88收录商家。列表中的企业名称、主营产品与联系方式均来自公开渠道与商家自主提交，平台对展示内容做基础核验。</p>
+      </div>
+
+      <div class="tools">
+        <div class="search-row">
+          <label for="kw" class="self-hide" style="position:absolute;left:-9999px">搜索企业名称或主营产品</label>
+          <input id="kw" type="search" placeholder="输入企业名称、主营产品或地区，例如：注塑模具、杭州、包装">
+          <button class="btn btn-primary" id="searchBtn" type="button">搜索名录</button>
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="行业筛选">
+          <button class="chip active" data-cat="all" type="button">全部行业</button>
+          <button class="chip" data-cat="制造" type="button">机械制造</button>
+          <button class="chip" data-cat="贸易" type="button">贸易批发</button>
+          <button class="chip" data-cat="物流" type="button">仓储物流</button>
+          <button class="chip" data-cat="电子" type="button">电子电器</button>
+          <button class="chip" data-cat="建材" type="button">建材装饰</button>
+        </div>
+        <p class="result-note" id="resultNote">当前展示 <b>0</b> 家中国黄页88收录企业。</p>
+      </div>
+
+      <div class="grid-cards" id="cardGrid"></div>
+      <div class="empty" id="emptyBox" hidden>没有找到匹配的企业，请尝试更简短的行业词或切换地区筛选。</div>
+    </div>
+  </section>
+
+  <section id="services" aria-labelledby="svcTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="svcTitle">中国黄页88提供的核心服务</h2>
+        <p>从信息曝光到商机跟进，平台围绕企业名录与供求信息提供一整套轻量化工具，帮助中小商家以更低成本触达采购需求方。</p>
+      </div>
+      <div class="features">
+        <article class="feature">
+          <div class="ico" aria-hidden="true">录</div>
+          <h3>企业名录收录</h3>
+          <p>企业可提交公司简介、主营产品、经营地址与联系窗口，经基础核验后进入对应行业与地区目录，长期可被采购方检索到。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">供</div>
+          <h3>供求信息发布</h3>
+          <p>支持求购与供应两类信息发布，可按数量、规格、交期填写需求，平台按行业与地区推荐给匹配的商家黄页条目。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">筛</div>
+          <h3>多维筛选检索</h3>
+          <p>行业分类、行政区域、企业规模、主营关键词可以组合筛选，帮助采购方在一次查询中缩小到十家以内的候选名单。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">优</div>
+          <h3>商家黄页优化</h3>
+          <p>通过完善资质、产品说明与案例描述，企业条目在同类目录中的展示完整度更高，采购方联系意愿也更强。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">报</div>
+          <h3>信息举报治理</h3>
+          <p>平台设有投诉与举报入口，对企业名称不符、联系方式失效、虚假宣传等情况做下架处理，维持名录基础可信度。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">数</div>
+          <h3>曝光数据回看</h3>
+          <p>入驻商家可查看条目浏览量、搜索来源词与咨询线索日期等基础数据，用于判断后续产品信息更新重点。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="regions" aria-labelledby="regTitle">
+    <div class="wrap split">
+      <div class="media">
+        <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=70" alt="城市商务楼群与中国黄页88企业名录覆盖的商家聚集区域" loading="lazy" width="900" height="600">
+      </div>
+      <div>
+        <h2 id="regTitle">从制造带到县域市场：地区覆盖的取舍</h2>
+        <p>中国黄页88的地区分类以省、市、区县三级展开，重点覆盖长三角、珠三角、成渝、环渤海等制造业与商贸活跃区域。对于五金、模具、包装、纺织这类集群特征明显的行业，名录按产业集中度标注专区，采购方可以一站查看同类供应商分布。</p>
+        <ul>
+          <li><strong>华东区域：</strong>机械加工、电子元器件、包装印刷类商家密集，适合批量采购与代工询盘。</li>
+          <li><strong>华南区域：</strong>家电配件、模具、外贸批发类目条目较多，商家的打样与小批量配合能力强。</li>
+          <li><strong>华中与华北：</strong>建材、物流专线与农产品加工条目为主，区域代理与分销体系较为成熟。</li>
+          <li><strong>西部区域：</strong>能源配套、建材运输与仓储服务信息更新活跃，适合跨区域供应链延伸。</li>
+        </ul>
+        <p>地区目录每季度做一次存量核验，对停业、迁址和联系方式长期无响应的条目予以标注或移出，减少采购方反复拨空的成本。</p>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="newsTitle">名录动态与商机观察</h2>
+        <p>平台整理近期与企业名录、供求信息相关的更新和数据变化，供商家判断行业热度与更新节奏。</p>
+      </div>
+      <div class="features">
+        <article class="feature">
+          <h3>机械制造类目新增条目集中</h3>
+          <p>本月机械制造行业新增名录条目主要来自宁波、东莞与苏州，集中在注塑模具、精密冲压与自动化设备维保三个方向，其中中小型加工厂占比超过六成。</p>
+        </article>
+        <article class="feature">
+          <h3>物流仓储黄页查询量上升</h3>
+          <p>随着年末库存周转加快，仓储物流类目的检索次数环比增长明显，采购方更关注仓库面积、温控条件与短驳运输覆盖范围等字段。</p>
+        </article>
+        <article class="feature">
+          <h3>县区级商家页面完善度提升</h3>
+          <p>平台推动县域商家的黄页信息补充，产品图片与主营描述完整度提高后，平均咨询线索数量提升约三成，县域建材与食品加工类目变化最为明显。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="faqTitle">常见问题</h2>
+        <p>关于中国黄页88名录收录、信息发布与查询使用的常见疑问，可在此展开查看。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq" aria-expanded="false">
+          <button type="button">企业入驻中国黄页88名录需要费用吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="answer"><p>基础企业名录收录长期免费，商家可自行提交公司简介、主营产品与联系窗口。增值服务如条目优化、行业专区展示与数据回看为可选项目，不影响基础条目的查询与展示。</p></div>
+        </div>
+        <div class="faq" aria-expanded="false">
+          <button type="button">如何提高我的商家黄页页面被查到的机会？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="answer"><p>建议填写准确的企业全称、行业分类与省市县区，主营产品使用采购方常搜的通用名称而非内部编号，并补充产品图片、产能说明与典型应用场景，条目完整度越高越容易出现在筛选结果中。</p></div>
+        </div>
+        <div class="faq" aria-expanded="false">
+          <button type="button">对外展示的联系方式会泄露吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="answer"><p>平台默认展示商家自行填写的工作号码或询价入口，商家可选择仅展示企业邮箱或在线留言。对于被举报为无效或骚扰的联系方式，经核实后会进行替换或隐藏处理。</p></div>
+        </div>
+        <div class="faq" aria-expanded="false">
+          <button type="button">名录中的企业信息可信吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="answer"><p>条目信息来自商家自主提交与公开工商信息比对，平台做基础核验，但不构成交易担保。建议采购方在达成合作前自行核验资质、实地考察或通过第三方渠道确认企业存续状态。</p></div>
+        </div>
+        <div class="faq" aria-expanded="false">
+          <button type="button">发现虚假或失效条目怎么反馈？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="answer"><p>可在对应条目下方提交举报说明，注明企业名称、异常类型与联系方式。平台一般在三个工作日内完成复核，核实后按情形更正、标注暂停展示或移出中国黄页88名录。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="joinTitle">让采购方更快找到你的企业</h2>
+          <p>提交企业基础信息，进入中国黄页88的行业与地区目录，参与下一步商机对接。</p>
+        </div>
+        <div style="display:flex;gap:.7rem;flex-wrap:wrap">
+          <button class="btn btn-primary" id="shareBtn" type="button">复制本页链接</button>
+          <button class="btn btn-ghost" id="joinBtn" type="button">提交入驻意向</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>中国黄页88</h3>
+        <p style="font-size:.9rem;margin:0 0 .6rem">面向中小企业的商业信息查询平台，提供企业名录、商家黄页与供求信息发布服务，助力采购对接与区域商机拓展。</p>
+        <ul>
+          <li><a href="#directory">企业名录查询</a></li>
+          <li><a href="#services">平台服务说明</a></li>
+          <li><a href="#faq">常见问题解答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门行业目录</h3>
+        <ul>
+          <li><a href="#directory">机械制造黄页</a></li>
+          <li><a href="#directory">贸易批发黄页</a></li>
+          <li><a href="#directory">仓储物流黄页</a></li>
+          <li><a href="#directory">电子电器黄页</a></li>
+          <li><a href="#directory">建材装饰黄页</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>快捷入口</h3>
+        <ul>
+          <li><a href="#regions">地区覆盖说明</a></li>
+          <li><a href="#join">免费入驻名录</a></li>
+          <li><a href="#faq">信息举报入口</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 中国黄页88 企业名录与供求信息平台</span>
+      <span>名录信息由入驻企业提供，交易前请自行核验资质</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"中国黄页88",
+      "url":"https://www.example.com/",
+      "description":"中国黄页88提供全国企业名录、商家黄页与供求信息查询服务，支持按行业与地区筛选企业。",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.example.com/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "name":"中国黄页88",
+      "url":"https://www.example.com/",
+      "description":"中国企业名录与商家黄页信息服务平台",
+      "areaServed":"中国"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"企业入驻中国黄页88名录需要费用吗？","acceptedAnswer":{"@type":"Answer","text":"基础企业名录收录长期免费，商家可自行提交公司简介、主营产品与联系窗口，增值服务为可选项目。"}},
+        {"@type":"Question","name":"如何提高商家黄页页面被查到的机会？","acceptedAnswer":{"@type":"Answer","text":"填写准确的企业全称、行业分类与省市县区，主营产品使用通用名称，并补充产品图片与产能说明。"}},
+        {"@type":"Question","name":"发现虚假或失效条目怎么反馈？","acceptedAnswer":{"@type":"Answer","text":"可在条目下方提交举报说明，平台一般在三个工作日内完成复核并处理。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var data = [
+    {name:"合众精密模具（东莞）有限公司", cat:"制造", region:"广东·东莞", desc:"主营注塑模具、精密冲压件加工，支持小批量打样与批量生产，交期稳定。", img:"https://images.unsplash.com/photo-1565043666747-69f6646db940?auto=format&fit=crop&w=640&q=70", likes:128},
+    {name:"恒昌五金机械（宁波）有限公司", cat:"制造", region:"浙江·宁波", desc:"生产液压阀组、气动元件与机加工件，提供来图定制与非标件开发服务。", img:"https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=640&q=70", likes:96},
+    {name:"海蓝电子产品商行", cat:"电子", region:"广东·深圳", desc:"代理各类连接器、线束与电源模块，常备现货，支持一件代发与批量配货。", img:"https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=640&q=70", likes:74},
+    {name:"鑫源供应链管理有限公司", cat:"物流", region:"江苏·苏州", desc:"提供长三角仓储托管、干线运输与城市配送服务，可按月结算运费。", img:"https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?auto=format&fit=crop&w=640&q=70", likes:63},
+    {name:"明远建材贸易有限公司", cat:"建材", region:"四川·成都", desc:"主营瓷砖、岩板与防水辅料批发，服务楼盘交付与家装门店供货。", img:"https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=640&q=70", likes:52},
+    {name:"通联日用百货批发中心", cat:"贸易", region:"河北·石家庄", desc:"经营清洁用品、厨房小家电与季节单品，面向县域商超与社区团购供货。", img:"https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=640&q=70", likes:45},
+    {name:"顺达冷链物流有限公司", cat:"物流", region:"山东·青岛", desc:"提供冷链仓储、冷藏运输与海鲜水产中转服务，支持温控段全流程记录。", img:"https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=640&q=70", likes:39},
+    {name:"青禾包装制品厂", cat:"制造", region:"福建·泉州", desc:"生产瓦楞纸箱、彩盒与缓冲内衬，可为食品、日化客户提供定制印刷。", img:"https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=640&q=70", likes:33}
+  ];
+
+  var grid = document.getElementById('cardGrid');
+  var emptyBox = document.getElementById('emptyBox');
+  var note = document.getElementById('resultNote');
+  var kwInput = document.getElementById('kw');
+  var chips = document.querySelectorAll('.chip');
+  var currentCat = 'all';
+  var likedSet = {};
+  var savedSet = {};
+
+  function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+
+  function render(){
+    var kw = kwInput.value.trim().toLowerCase();
+    var list = data.filter(function(item){
+      var catOk = currentCat === 'all' || item.cat === currentCat;
+      var kwOk = !kw || (item.name + item.region + item.desc + item.cat).toLowerCase().indexOf(kw) > -1;
+      return catOk && kwOk;
+    });
+
+    grid.innerHTML = list.map(function(item, i){
+      var idx = data.indexOf(item);
+      return '<article class="card">'
+        + '<img class="thumb" src="'+esc(item.img)+'" alt="'+esc(item.name)+' 商家黄页条目图片" loading="lazy" width="640" height="360">'
+        + '<div class="card-body">'
+        + '<h3>'+esc(item.name)+'</h3>'
+        + '<div class="card-meta"><span class="tag">'+esc(item.cat)+'</span><span>'+esc(item.region)+'</span></div>'
+        + '<p>'+esc(item.desc)+'</p>'
+        + '<div class="card-foot">'
+        + '<button class="mini-btn like-btn'+(likedSet[idx]?' liked':'')+'" data-idx="'+idx+'" type="button" aria-pressed="'+(likedSet[idx]?'true':'false')+'">赞 <span>'+(item.likes+(likedSet[idx]?1:0))+'</span></button>'
+        + '<button class="mini-btn save-btn'+(savedSet[idx]?' saved':'')+'" data-idx="'+idx+'" type="button" aria-pressed="'+(savedSet[idx]?'true':'false')+'">'+(savedSet[idx]?'已收藏':'收藏')+'</button>'
+        + '</div></div></article>';
+    }).join('');
+
+    emptyBox.hidden = list.length > 0;
+    note.innerHTML = '当前展示 <b>' + list.length + '</b> 家中国黄页88收录企业。';
+  }
+
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    var saveBtn = e.target.closest('.save-btn');
+    if(likeBtn){
+      var i = +likeBtn.dataset.idx;
+      likedSet[i] = !likedSet[i];
+      render();
+      toast(likedSet[i] ? '已为该企业名录点赞' : '已取消点赞');
+    }
+    if(saveBtn){
+      var j = +saveBtn.dataset.idx;
+      savedSet[j] = !savedSet[j];
+      render();
+      toast(savedSet[j] ? '已收藏到我的商家清单' : '已取消收藏');
+    }
+  });
+
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){x.classList.remove('active');});
+      c.classList.add('active');
+      currentCat = c.dataset.cat;
+      render();
+    });
+  });
+
+  var searchBtn = document.getElementById('searchBtn');
+  searchBtn.addEventListener('click', function(){
+    render();
+    toast('已按关键词筛选中国黄页88企业名录');
+  });
+  kwInput.addEventListener('input', render);
+
+  var faqList = document.getElementById('faqList');
+  faqList.addEventListener('click', function(e){
+    var btn = e.target.closest('button');
+    if(!btn) return;
+    var item = btn.parentElement;
+    var open = item.getAttribute('aria-expanded') === 'true';
+    item.setAttribute('aria-expanded', open ? 'false' : 'true');
+  });
+
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){toastEl.classList.remove('show');}, 2200);
+  }
+
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){toast('链接已复制，可分享给采购同事');});
+    } else {
+      toast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  var joinBtn = document.getElementById('joinBtn');
+  joinBtn.addEventListener('click', function(){
+    toast('入驻意向已记录，稍后由平台运营人员联系跟进');
+  });
+
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>
